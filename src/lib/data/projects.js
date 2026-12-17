@@ -18,31 +18,30 @@
 /** @type {Project[]} */
 export const projects = [
 	{
-		id: 'ecommerce-platform',
-		title: 'E-Commerce Platform',
+		id: 'sijutech-growth-cro',
+		title: 'SijuTech — Growth & CRO Lab',
 		description:
-			'A full-stack e-commerce solution with real-time inventory, Stripe payments, and an admin dashboard.',
+			'Consumer e-commerce funnel upgraded with 3 live A/B experiments, real-time event tracking, a QA variant switcher, and a z-test significance dashboard.',
 		longDescription:
-			'Built a complete e-commerce platform featuring product search with filters, real-time inventory tracking, Stripe checkout integration, order management, and a comprehensive admin panel with analytics.',
-		technologies: ['React', 'Node.js', 'PostgreSQL', 'Stripe', 'Redis', 'Docker'],
-		category: 'Full Stack',
+			'Built an end-to-end conversion rate optimization (CRO) lab on top of a React 19 + Node.js/PostgreSQL e-commerce store. Features deterministic 50/50 visitor bucketing, URL variant overrides (?variant=control / ?variant=variant_b), 3 hypothesis-driven funnel experiments (Hero social proof, PDP trust & cart feedback, Cart $300 free-shipping progress bar), live funnel event QA logging, a two-proportion z-test results dashboard (/growth), and an EXPERIMENTS.md defense case study.',
+		technologies: ['React 19', 'A/B Testing', 'Funnel Analytics', 'Redux Toolkit', 'Node.js', 'PostgreSQL'],
+		category: 'Growth & CRO',
 		image: '/images/project-placeholder.svg',
-		liveUrl: 'https://example.com',
-		githubUrl: 'https://github.com',
+		liveUrl: 'https://khalilgadgets.netlify.app/',
+		githubUrl: 'https://github.com/sijuademi/techgadget',
 		featured: true
 	},
 	{
-		id: 'task-management-app',
-		title: 'Task Management App',
+		id: 'taskflow-kanban',
+		title: 'TaskFlow',
 		description:
-			'A collaborative task manager with drag-and-drop boards, real-time updates, and team workspaces.',
+			'A Kanban task management app built with Svelte 5, SvelteKit, TypeScript, Tailwind CSS, and Netlify Database (Postgres).',
 		longDescription:
-			'Developed a Kanban-style task management application supporting multiple workspaces, drag-and-drop card management, real-time collaboration via WebSockets, and customizable workflows.',
-		technologies: ['React', 'TypeScript', 'Firebase', 'Tailwind CSS', 'DnD Kit'],
-		category: 'Frontend',
+			'Developed a Kanban-style task management application with Svelte 5 runes, SvelteKit SSR, Postgres persistence via @netlify/database with automated SQL migrations, and unit/E2E testing.',
+		technologies: ['Svelte 5', 'SvelteKit', 'TypeScript', 'PostgreSQL', 'Tailwind CSS'],
+		category: 'Full Stack',
 		image: '/images/project-placeholder.svg',
-		liveUrl: 'https://example.com',
-		githubUrl: 'https://github.com',
+		githubUrl: 'https://github.com/sijuademi',
 		featured: true
 	},
 	{
@@ -83,7 +82,7 @@ export const projects = [
 		category: 'Frontend',
 		image: '/images/project-placeholder.svg',
 		liveUrl: '#',
-		githubUrl: 'https://github.com',
+		githubUrl: 'https://github.com/sijuademi/my-portfolio',
 		featured: true
 	},
 	{
